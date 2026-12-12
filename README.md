@@ -1,5 +1,5 @@
 # OpenExam AI
-
+ 
 A full-stack Student and Teacher academic workspace built for secondary, higher-secondary, and university learners and educators — featuring 20-language localization, adaptive study planning, exam preparation, OMR and written script grading, Google Classroom integration, and cloud sync.
 
 Built by **Tahmid Kibria** (Team Leader, RSIC) — [tahmid.html-5.me](https://tahmid.html-5.me/) · [rsic.my-board.org](https://rsic.my-board.org/)
