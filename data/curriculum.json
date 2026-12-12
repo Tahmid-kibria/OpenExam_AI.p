@@ -1,0 +1,3354 @@
+{
+  "1": [
+    {
+      "subject": "আমার বাংলা বই",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "পাঠ প্রস্তুতি (ছবি দেখা ও কথা বলা)"
+        },
+        {
+          "number": 2,
+          "title": "বর্ণমালা পরিচিতি (স্বরবর্ণ ও ব্যঞ্জনবর্ণ)"
+        },
+        {
+          "number": 3,
+          "title": "কার-চিহ্ন পরিচিতি"
+        },
+        {
+          "number": 4,
+          "title": "ছড়া (আতা গাছে তোতা পাখি, মামার বাড়ি, ইত্যাদি)"
+        },
+        {
+          "number": 5,
+          "title": "ছোট ছোট গল্প"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Greetings & Farewell"
+        },
+        {
+          "number": 2,
+          "title": "Alphabet (A-Z)"
+        },
+        {
+          "number": 3,
+          "title": "Numbers (1-10)"
+        },
+        {
+          "number": 4,
+          "title": "Rhymes"
+        },
+        {
+          "number": 5,
+          "title": "Colors & Animals"
+        },
+        {
+          "number": 6,
+          "title": "Everyday Simple Words"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "তুলনা করা"
+        },
+        {
+          "number": 2,
+          "title": "সংখ্যা (১ থেকে ১০০)"
+        },
+        {
+          "number": 3,
+          "title": "যোগের ধারণা"
+        },
+        {
+          "number": 4,
+          "title": "বিয়োগের ধারণা"
+        },
+        {
+          "number": 5,
+          "title": "শূন্যের ধারণা"
+        },
+        {
+          "number": 6,
+          "title": "জ্যামিতিক আকৃতি"
+        },
+        {
+          "number": 7,
+          "title": "বাংলাদেশি মুদ্রা ও নোট"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "subject": "আমার বাংলা বই",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "যুক্তবর্ণ পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "ছড়া ও কবিতা (আমাদের ছোট নদী, ট্রেন, কাজের আনন্দ)"
+        },
+        {
+          "number": 3,
+          "title": "গল্প (জলপরি ও কাঠুরে, সুন্দরবনের প্রাণী, মুক্তিযুদ্ধের গল্প)"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Introductions"
+        },
+        {
+          "number": 2,
+          "title": "Numbers (1-50)"
+        },
+        {
+          "number": 3,
+          "title": "Days of the Week"
+        },
+        {
+          "number": 4,
+          "title": "Sizes & Shapes"
+        },
+        {
+          "number": 5,
+          "title": "Animals & Birds"
+        },
+        {
+          "number": 6,
+          "title": "Simple Dialogues"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "সংখ্যা ও স্থানীয় মান"
+        },
+        {
+          "number": 2,
+          "title": "যোগ ও বিয়োগ (হাতে রেখে)"
+        },
+        {
+          "number": 3,
+          "title": "গুণের ধারণা ও নামতা (১-১০)"
+        },
+        {
+          "number": 4,
+          "title": "ভাগের ধারণা"
+        },
+        {
+          "number": 5,
+          "title": "ভগ্নাংশের প্রাথমিক ধারণা"
+        },
+        {
+          "number": 6,
+          "title": "পরিমাপ (দৈর্ঘ্য, ওজন, সময়)"
+        },
+        {
+          "number": 7,
+          "title": "জ্যামিতি"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "subject": "আমার বাংলা বই",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ছবি ও কথা"
+        },
+        {
+          "number": 2,
+          "title": "রাজা ও তার তিন কন্যা"
+        },
+        {
+          "number": 3,
+          "title": "ঘুড়ি"
+        },
+        {
+          "number": 4,
+          "title": "আদর্শ ছেলে"
+        },
+        {
+          "number": 5,
+          "title": "আমাদের গ্রাম"
+        },
+        {
+          "number": 6,
+          "title": "স্বাধীনতা দিবস"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Greetings & Introductions"
+        },
+        {
+          "number": 2,
+          "title": "Numbers (1-100)"
+        },
+        {
+          "number": 3,
+          "title": "Commands & Instructions"
+        },
+        {
+          "number": 4,
+          "title": "Occupations"
+        },
+        {
+          "number": 5,
+          "title": "Months of the Year"
+        },
+        {
+          "number": 6,
+          "title": "Punctuation & Short Paragraphs"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "সংখ্যা"
+        },
+        {
+          "number": 2,
+          "title": "যোগ"
+        },
+        {
+          "number": 3,
+          "title": "বিয়োগ"
+        },
+        {
+          "number": 4,
+          "title": "গুণ"
+        },
+        {
+          "number": 5,
+          "title": "ভাগ"
+        },
+        {
+          "number": 6,
+          "title": "বাংলাদেশি মুদ্রা ও নোট"
+        },
+        {
+          "number": 7,
+          "title": "ভগ্নাংশ"
+        },
+        {
+          "number": 8,
+          "title": "পরিমাপ"
+        },
+        {
+          "number": 9,
+          "title": "জ্যামিতি (বিন্দু, রেখা, কোণ, চতুর্ভুজ)"
+        },
+        {
+          "number": 10,
+          "title": "উপাত্ত বিন্যস্তকরণ"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আমাদের পরিবেশ"
+        },
+        {
+          "number": 2,
+          "title": "জীব ও জড়"
+        },
+        {
+          "number": 3,
+          "title": "বিভিন্ন ধরনের পদার্থ"
+        },
+        {
+          "number": 4,
+          "title": "পানির উৎস"
+        },
+        {
+          "number": 5,
+          "title": "মাটি"
+        },
+        {
+          "number": 6,
+          "title": "খাদ্য"
+        },
+        {
+          "number": 7,
+          "title": "স্বাস্থ্যবিধি"
+        },
+        {
+          "number": 8,
+          "title": "প্রযুক্তি ও তথ্য"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "প্রাকৃতিক ও সামাজিক পরিবেশ"
+        },
+        {
+          "number": 2,
+          "title": "সমাজে মিলেমিশে বসবাস"
+        },
+        {
+          "number": 3,
+          "title": "আমাদের জাতির পিতা"
+        },
+        {
+          "number": 4,
+          "title": "আমাদের ইতিহাস ও সংস্কৃতি"
+        },
+        {
+          "number": 5,
+          "title": "মহাদেশ ও মহাসাগর"
+        }
+      ]
+    },
+    {
+      "subject": "ধর্ম ও নৈতিক শিক্ষা",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "মৌলিক বিশ্বাস ও আকাইদ/ধর্মগ্রন্থ"
+        },
+        {
+          "number": 2,
+          "title": "ইবাদত/উপাসনা ও প্রার্থনা"
+        },
+        {
+          "number": 3,
+          "title": "আখলাক/নৈতিকতা ও মানবিক মূল্যবোধ"
+        },
+        {
+          "number": 4,
+          "title": "মহামানবদের জীবনাদর্শ"
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "subject": "আমার বাংলা বই",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বাংলাদেশের প্রকৃতি"
+        },
+        {
+          "number": 2,
+          "title": "পালকির গান"
+        },
+        {
+          "number": 3,
+          "title": "বাংলার খোকা"
+        },
+        {
+          "number": 4,
+          "title": "বীরশ্রেষ্ঠদের বীরগাথা"
+        },
+        {
+          "number": 5,
+          "title": "মা"
+        },
+        {
+          "number": 6,
+          "title": "মোবাইল ফোন"
+        },
+        {
+          "number": 7,
+          "title": "ঘুরে আসি সোনারগাঁও"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "About Me"
+        },
+        {
+          "number": 2,
+          "title": "Family"
+        },
+        {
+          "number": 3,
+          "title": "Traffic Rules"
+        },
+        {
+          "number": 4,
+          "title": "Food & Meals"
+        },
+        {
+          "number": 5,
+          "title": "Letter Writing"
+        },
+        {
+          "number": 6,
+          "title": "Holiday"
+        },
+        {
+          "number": 7,
+          "title": "Sagar and His Family"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বড় সংখ্যা ও স্থানীয় মান"
+        },
+        {
+          "number": 2,
+          "title": "যোগ ও বিয়োগ"
+        },
+        {
+          "number": 3,
+          "title": "গুণ"
+        },
+        {
+          "number": 4,
+          "title": "ভাগ"
+        },
+        {
+          "number": 5,
+          "title": "গাণিতিক প্রতীক"
+        },
+        {
+          "number": 6,
+          "title": "গুণিতক ও গুণনীয়ক"
+        },
+        {
+          "number": 7,
+          "title": "সাধারণ ভগ্নাংশ"
+        },
+        {
+          "number": 8,
+          "title": "দশমিক ভগ্নাংশ"
+        },
+        {
+          "number": 9,
+          "title": "পরিমাপ"
+        },
+        {
+          "number": 10,
+          "title": "সময়"
+        },
+        {
+          "number": 11,
+          "title": "উপাত্ত বিন্যস্তকরণ"
+        },
+        {
+          "number": 12,
+          "title": "রেখা ও কোণ"
+        },
+        {
+          "number": 13,
+          "title": "ত্রিভুজ"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "জীব ও পরিবেশ"
+        },
+        {
+          "number": 2,
+          "title": "উদ্ভিদ ও প্রাণী"
+        },
+        {
+          "number": 3,
+          "title": "মাটি"
+        },
+        {
+          "number": 4,
+          "title": "খাদ্য"
+        },
+        {
+          "number": 5,
+          "title": "স্বাস্থ্যবিধি"
+        },
+        {
+          "number": 6,
+          "title": "পদার্থ"
+        },
+        {
+          "number": 7,
+          "title": "প্রাকৃতিক সম্পদ"
+        },
+        {
+          "number": 8,
+          "title": "মহাবিশ্ব"
+        },
+        {
+          "number": 9,
+          "title": "আমাদের জীবনে প্রযুক্তি"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আমাদের পরিবেশ ও সমাজ"
+        },
+        {
+          "number": 2,
+          "title": "সমাজে পরস্পরের সহযোগিতা"
+        },
+        {
+          "number": 3,
+          "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী"
+        },
+        {
+          "number": 4,
+          "title": "নাগরিক অধিকার ও মূল্যবোধ"
+        },
+        {
+          "number": 5,
+          "title": "বাংলাদেশের ভূপ্রকৃতি"
+        },
+        {
+          "number": 6,
+          "title": "এশিয়া মহাদেশ"
+        }
+      ]
+    },
+    {
+      "subject": "ধর্ম ও নৈতিক শিক্ষা",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ধর্মীয় বিশ্বাস ও নৈতিকতা"
+        },
+        {
+          "number": 2,
+          "title": "উপাসনা ও ধর্মীয় আচার"
+        },
+        {
+          "number": 3,
+          "title": "চরিত্র গঠন ও মানবসেবা"
+        },
+        {
+          "number": 4,
+          "title": "ধর্মীয় ব্যক্তিত্বদের জীবনী"
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "subject": "আমার বাংলা বই",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "এই দেশ এই মানুষ"
+        },
+        {
+          "number": 2,
+          "title": "সংকল্প"
+        },
+        {
+          "number": 3,
+          "title": "সুন্দরবনের প্রাণী"
+        },
+        {
+          "number": 4,
+          "title": "ফুটবল খেলোয়াড়"
+        },
+        {
+          "number": 5,
+          "title": "স্মরণীয় যাঁরা চিরদিন"
+        },
+        {
+          "number": 6,
+          "title": "ঘাসফুল"
+        },
+        {
+          "number": 7,
+          "title": "বিদায় হজ"
+        },
+        {
+          "number": 8,
+          "title": "দুই তীরে"
+        },
+        {
+          "number": 9,
+          "title": "অপেক্ষা"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Hello!"
+        },
+        {
+          "number": 2,
+          "title": "See You!"
+        },
+        {
+          "number": 3,
+          "title": "Saikat's Family"
+        },
+        {
+          "number": 4,
+          "title": "Leisure"
+        },
+        {
+          "number": 5,
+          "title": "Eat Healthy"
+        },
+        {
+          "number": 6,
+          "title": "Be Healthy"
+        },
+        {
+          "number": 7,
+          "title": "Cyclones"
+        },
+        {
+          "number": 8,
+          "title": "Liberation War Museum"
+        },
+        {
+          "number": 9,
+          "title": "City Streets and Country Roads"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গুণ"
+        },
+        {
+          "number": 2,
+          "title": "ভাগ"
+        },
+        {
+          "number": 3,
+          "title": "চার প্রক্রিয়া সম্পর্কিত সমস্যাবলি"
+        },
+        {
+          "number": 4,
+          "title": "গাণিতিক প্রতীক"
+        },
+        {
+          "number": 5,
+          "title": "গুণিতক ও গুণনীয়ক"
+        },
+        {
+          "number": 6,
+          "title": "ভগ্নাংশ"
+        },
+        {
+          "number": 7,
+          "title": "দশমিক ভগ্নাংশ"
+        },
+        {
+          "number": 8,
+          "title": "গড়"
+        },
+        {
+          "number": 9,
+          "title": "শতকরা"
+        },
+        {
+          "number": 10,
+          "title": "জ্যামিতি (চতুর্ভুজ ও বৃত্ত)"
+        },
+        {
+          "number": 11,
+          "title": "পরিমাপ"
+        },
+        {
+          "number": 12,
+          "title": "সময়"
+        },
+        {
+          "number": 13,
+          "title": "উপাত্ত বিন্যস্তকরণ"
+        },
+        {
+          "number": 14,
+          "title": "ক্যালকুলেটর ও কম্পিউটার"
+        }
+      ]
+    },
+    {
+      "subject": "প্রাথমিক বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আমাদের পরিবেশ"
+        },
+        {
+          "number": 2,
+          "title": "পরিবেশ দূষণ"
+        },
+        {
+          "number": 3,
+          "title": "জীবনের জন্য পানি"
+        },
+        {
+          "number": 4,
+          "title": "বায়ু"
+        },
+        {
+          "number": 5,
+          "title": "পদার্থ ও শক্তি"
+        },
+        {
+          "number": 6,
+          "title": "সুস্থ জীবনের জন্য খাদ্য"
+        },
+        {
+          "number": 7,
+          "title": "স্বাস্থ্যবিধি"
+        },
+        {
+          "number": 8,
+          "title": "মহাবিশ্ব"
+        },
+        {
+          "number": 9,
+          "title": "আমাদের জীবনে প্রযুক্তি"
+        },
+        {
+          "number": 10,
+          "title": "আমাদের জীবনে তথ্য"
+        },
+        {
+          "number": 11,
+          "title": "আবহাওয়া ও জলবায়ু"
+        },
+        {
+          "number": 12,
+          "title": "জলবায়ু পরিবর্তন"
+        },
+        {
+          "number": 13,
+          "title": "প্রাকৃতিক সম্পদ"
+        },
+        {
+          "number": 14,
+          "title": "জনসংখ্যা ও প্রাকৃতিক পরিবেশ"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আমাদের মুক্তিযুদ্ধ"
+        },
+        {
+          "number": 2,
+          "title": "ব্রিটিশ শাসন"
+        },
+        {
+          "number": 3,
+          "title": "বাংলাদেশের ঐতিহাসিক স্থান ও নিদর্শন"
+        },
+        {
+          "number": 4,
+          "title": "আমাদের অর্থনীতি: কৃষি ও শিল্প"
+        },
+        {
+          "number": 5,
+          "title": "জনসংখ্যা"
+        },
+        {
+          "number": 6,
+          "title": "জলবায়ু এবং দুর্যোগ"
+        },
+        {
+          "number": 7,
+          "title": "মানবাধিকার"
+        },
+        {
+          "number": 8,
+          "title": "আমাদের দায়িত্ব ও কর্তব্য"
+        },
+        {
+          "number": 9,
+          "title": "গণতান্ত্রিক মনোভাব"
+        },
+        {
+          "number": 10,
+          "title": "নারী-পুরুষ সমতা"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশ ও বিশ্ব"
+        }
+      ]
+    },
+    {
+      "subject": "ধর্ম ও নৈতিক শিক্ষা",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আকাইদ/মৌলিক বিশ্বাস"
+        },
+        {
+          "number": 2,
+          "title": "ইবাদত/উপাসনা"
+        },
+        {
+          "number": 3,
+          "title": "আখলাক/নৈতিক জীবন"
+        },
+        {
+          "number": 4,
+          "title": "ধর্মগ্রন্থ পাঠ ও শিক্ষা"
+        },
+        {
+          "number": 5,
+          "title": "নবি-রাসুল/অবতার ও মহাপুরুষদের জীবনাদর্শ"
+        }
+      ]
+    }
+  ],
+  "6": [
+    {
+      "subject": "চারুপাঠ (বাংলা ১ম পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গদ্য: সততার পুরস্কার"
+        },
+        {
+          "number": 2,
+          "title": "গদ্য: মিনু"
+        },
+        {
+          "number": 3,
+          "title": "গদ্য: নীলনদ আর পিরামিডের দেশ"
+        },
+        {
+          "number": 4,
+          "title": "গদ্য: তোলপাড়"
+        },
+        {
+          "number": 5,
+          "title": "গদ্য: মাদার তেরেসা"
+        },
+        {
+          "number": 6,
+          "title": "পদ্য: জন্মভূমি"
+        },
+        {
+          "number": 7,
+          "title": "পদ্য: সুখ"
+        },
+        {
+          "number": 8,
+          "title": "পদ্য: মানুষ জাতি"
+        },
+        {
+          "number": 9,
+          "title": "পদ্য: ঝিঙে ফুল"
+        },
+        {
+          "number": 10,
+          "title": "পদ্য: আসমানী"
+        },
+        {
+          "number": 11,
+          "title": "পদ্য: মুজিব"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলা ব্যাকরণ ও নির্মিতি (বাংলা ২য় পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ভাষা ও বাংলা ভাষা"
+        },
+        {
+          "number": 2,
+          "title": "ধ্বনিতত্ত্ব"
+        },
+        {
+          "number": 3,
+          "title": "রূপতত্ত্ব"
+        },
+        {
+          "number": 4,
+          "title": "বাক্যতত্ত্ব"
+        },
+        {
+          "number": 5,
+          "title": "বাগর্থ"
+        },
+        {
+          "number": 6,
+          "title": "বিরামচিহ্ন"
+        },
+        {
+          "number": 7,
+          "title": "ভাবসম্প্রসারণ ও সারমর্ম"
+        },
+        {
+          "number": 8,
+          "title": "চিঠিপত্র ও প্রবন্ধ রচনা"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today (English 1st Paper)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Going to a new school"
+        },
+        {
+          "number": 2,
+          "title": "Congratulations! Well done!"
+        },
+        {
+          "number": 3,
+          "title": "At a railway station"
+        },
+        {
+          "number": 4,
+          "title": "Where are you from?"
+        },
+        {
+          "number": 5,
+          "title": "Thanks for your work"
+        },
+        {
+          "number": 6,
+          "title": "Health is wealth"
+        },
+        {
+          "number": 7,
+          "title": "Holding Hands"
+        },
+        {
+          "number": 8,
+          "title": "Grocery shopping"
+        },
+        {
+          "number": 9,
+          "title": "Mujib in School days"
+        }
+      ]
+    },
+    {
+      "subject": "English Grammar and Composition (English 2nd Paper)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Parts of Speech"
+        },
+        {
+          "number": 2,
+          "title": "Articles"
+        },
+        {
+          "number": 3,
+          "title": "Tense"
+        },
+        {
+          "number": 4,
+          "title": "Sentences"
+        },
+        {
+          "number": 5,
+          "title": "Punctuation"
+        },
+        {
+          "number": 6,
+          "title": "Paragraph Writing"
+        },
+        {
+          "number": 7,
+          "title": "Letter & Application"
+        },
+        {
+          "number": 8,
+          "title": "Composition"
+        }
+      ]
+    },
+    {
+      "subject": "গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ"
+        },
+        {
+          "number": 2,
+          "title": "অনুপাত ও শতকরা"
+        },
+        {
+          "number": 3,
+          "title": "পূর্ণসংখ্যা"
+        },
+        {
+          "number": 4,
+          "title": "বীজগণিতীয় রাশি"
+        },
+        {
+          "number": 5,
+          "title": "সরল সমীকরণ"
+        },
+        {
+          "number": 6,
+          "title": "জ্যামিতির মৌলিক ধারণা"
+        },
+        {
+          "number": 7,
+          "title": "ব্যবহারিক জ্যামিতি"
+        },
+        {
+          "number": 8,
+          "title": "তথ্য ও উপাত্ত"
+        }
+      ]
+    },
+    {
+      "subject": "বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ"
+        },
+        {
+          "number": 2,
+          "title": "জীবজগৎ"
+        },
+        {
+          "number": 3,
+          "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন"
+        },
+        {
+          "number": 4,
+          "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য"
+        },
+        {
+          "number": 5,
+          "title": "সালোকসংশ্লেষণ"
+        },
+        {
+          "number": 6,
+          "title": "সংবেদী অঙ্গ"
+        },
+        {
+          "number": 7,
+          "title": "পদার্থের বৈশিষ্ট্য ও বাহ্যিক প্রভাব"
+        },
+        {
+          "number": 8,
+          "title": "মিশ্রণ"
+        },
+        {
+          "number": 9,
+          "title": "আলোর ঘটনা"
+        },
+        {
+          "number": 10,
+          "title": "গতি"
+        },
+        {
+          "number": 11,
+          "title": "বল এবং সরল যন্ত্র"
+        },
+        {
+          "number": 12,
+          "title": "পৃথিবীর উৎপত্তি ও গঠন"
+        },
+        {
+          "number": 13,
+          "title": "খাদ্য ও পুষ্টি"
+        },
+        {
+          "number": 14,
+          "title": "পরিবেশের ভারসাম্য এবং আমাদের জীবন"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বাংলাদেশের ইতিহাস"
+        },
+        {
+          "number": 2,
+          "title": "বাংলাদেশ ও বিশ্বসভ্যতা"
+        },
+        {
+          "number": 3,
+          "title": "বিশ্ব-ভৌগোলিক পরিমণ্ডলে বাংলাদেশ"
+        },
+        {
+          "number": 4,
+          "title": "বাংলাদেশের জনসংখ্যা পরিচিতি"
+        },
+        {
+          "number": 5,
+          "title": "বাংলাদেশের সমাজ"
+        },
+        {
+          "number": 6,
+          "title": "বাংলাদেশের সংস্কৃতি"
+        },
+        {
+          "number": 7,
+          "title": "বাংলাদেশের অর্থনীতি"
+        },
+        {
+          "number": 8,
+          "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক"
+        },
+        {
+          "number": 9,
+          "title": "বাংলাদেশের পরিবেশ"
+        },
+        {
+          "number": 10,
+          "title": "বাংলাদেশের শিশু অধিকার"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশে শিশুর বেড়ে ওঠা ও প্রতিবন্ধকতা"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশ ও আঞ্চলিক সহযোগিতা"
+        },
+        {
+          "number": 13,
+          "title": "টেকসই উন্নয়ন অভীষ্ট (SDG)"
+        }
+      ]
+    },
+    {
+      "subject": "তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি"
+        },
+        {
+          "number": 3,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার"
+        },
+        {
+          "number": 4,
+          "title": "ওয়ার্ড প্রসেসিং"
+        },
+        {
+          "number": 5,
+          "title": "ইন্টারনেট পরিচিতি"
+        }
+      ]
+    },
+    {
+      "subject": "ধর্ম ও নৈতিক শিক্ষা",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আকাইদ/ধর্মীয় বিশ্বাস"
+        },
+        {
+          "number": 2,
+          "title": "ইবাদত/উপাসনা"
+        },
+        {
+          "number": 3,
+          "title": "ধর্মগ্রন্থ শিক্ষা"
+        },
+        {
+          "number": 4,
+          "title": "আখলাক/নৈতিকতা"
+        },
+        {
+          "number": 5,
+          "title": "জীবনাদর্শ"
+        }
+      ]
+    },
+    {
+      "subject": "কৃষিশিক্ষা (ঐচ্ছিক)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আমাদের জীবনে কৃষি"
+        },
+        {
+          "number": 2,
+          "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি"
+        },
+        {
+          "number": 3,
+          "title": "কৃষি উপকরণ"
+        },
+        {
+          "number": 4,
+          "title": "কৃষি ও জলবায়ু"
+        },
+        {
+          "number": 5,
+          "title": "কৃষিজ উৎপাদন"
+        },
+        {
+          "number": 6,
+          "title": "বনায়ন"
+        }
+      ]
+    },
+    {
+      "subject": "গার্হস্থ্য বিজ্ঞান (ঐচ্ছিক)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গৃহ ও গৃহ পরিবেশের সাধারণ ধারণা"
+        },
+        {
+          "number": 2,
+          "title": "গৃহ ব্যবস্থাপনা"
+        },
+        {
+          "number": 3,
+          "title": "শিশুর বর্ধন ও বিকাশ"
+        },
+        {
+          "number": 4,
+          "title": "খাদ্য ও পুষ্টি"
+        },
+        {
+          "number": 5,
+          "title": "বস্ত্র পরিচ্ছদ"
+        }
+      ]
+    },
+    {
+      "subject": "চারু ও কারুকলা",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "চারু ও কারুকলা পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "বাংলাদেশের লোকশিল্প"
+        },
+        {
+          "number": 3,
+          "title": "ছবি আঁকার উপকরণ"
+        },
+        {
+          "number": 4,
+          "title": "রঙের ব্যবহার ও অনুশীলন"
+        }
+      ]
+    },
+    {
+      "subject": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "শরীরচর্চা ও সুস্থ জীবন"
+        },
+        {
+          "number": 2,
+          "title": "স্কাউটিং ও গার্ল গাইডিং"
+        },
+        {
+          "number": 3,
+          "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা"
+        },
+        {
+          "number": 4,
+          "title": "বয়ঃসন্ধিকাল"
+        }
+      ]
+    }
+  ],
+  "7": [
+    {
+      "subject": "সপ্তবর্ণা (বাংলা ১ম পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গদ্য: কাবুলিওয়ালা"
+        },
+        {
+          "number": 2,
+          "title": "গদ্য: লখার একুশে"
+        },
+        {
+          "number": 3,
+          "title": "গদ্য: মরু-ভাস্কর"
+        },
+        {
+          "number": 4,
+          "title": "গদ্য: শব্দ থেকে কবিতা"
+        },
+        {
+          "number": 5,
+          "title": "গদ্য: পিতৃপুরুষের গল্প"
+        },
+        {
+          "number": 6,
+          "title": "পদ্য: নতুন দেশ"
+        },
+        {
+          "number": 7,
+          "title": "পদ্য: কুলি-মজুর"
+        },
+        {
+          "number": 8,
+          "title": "পদ্য: আমার বাড়ি"
+        },
+        {
+          "number": 9,
+          "title": "পদ্য: শ্রাবণে"
+        },
+        {
+          "number": 10,
+          "title": "পদ্য: গারো পাহাড়ের নিচে"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলা ব্যাকরণ ও নির্মিতি (বাংলা ২য় পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ভাষা"
+        },
+        {
+          "number": 2,
+          "title": "ধ্বনি ও বর্ণ"
+        },
+        {
+          "number": 3,
+          "title": "শব্দ ও পদ"
+        },
+        {
+          "number": 4,
+          "title": "সন্ধি"
+        },
+        {
+          "number": 5,
+          "title": "কারক ও বিভক্তি"
+        },
+        {
+          "number": 6,
+          "title": "ক্রিয়ার কাল"
+        },
+        {
+          "number": 7,
+          "title": "বাগধারা"
+        },
+        {
+          "number": 8,
+          "title": "নির্মিতি ও প্রবন্ধ রচনা"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Attention"
+        },
+        {
+          "number": 2,
+          "title": "please"
+        },
+        {
+          "number": 3,
+          "title": "My study guide"
+        },
+        {
+          "number": 4,
+          "title": "What are friends for?"
+        },
+        {
+          "number": 5,
+          "title": "People who make a difference"
+        },
+        {
+          "number": 6,
+          "title": "Great women to remember"
+        },
+        {
+          "number": 7,
+          "title": "Leisure"
+        },
+        {
+          "number": 8,
+          "title": "Games and sports"
+        },
+        {
+          "number": 9,
+          "title": "Likes and dislikes"
+        },
+        {
+          "number": 10,
+          "title": "Climate change"
+        }
+      ]
+    },
+    {
+      "subject": "English Grammar and Composition",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Nouns & Pronouns"
+        },
+        {
+          "number": 2,
+          "title": "Adjectives & Verbs"
+        },
+        {
+          "number": 3,
+          "title": "Tense"
+        },
+        {
+          "number": 4,
+          "title": "Prepositions & Conjunctions"
+        },
+        {
+          "number": 5,
+          "title": "Voice & Narration"
+        },
+        {
+          "number": 6,
+          "title": "Letter & Application"
+        },
+        {
+          "number": 7,
+          "title": "Essay/Composition"
+        }
+      ]
+    },
+    {
+      "subject": "গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "মূলদ ও অমূলদ সংখ্যা"
+        },
+        {
+          "number": 2,
+          "title": "সমানুপাত ও লাভ-ক্ষতি"
+        },
+        {
+          "number": 3,
+          "title": "পরিমাপ"
+        },
+        {
+          "number": 4,
+          "title": "বীজগণিতীয় রাশির গুণ ও ভাগ"
+        },
+        {
+          "number": 5,
+          "title": "বীজগণিতীয় সূত্রাবলি ও প্রয়োগ"
+        },
+        {
+          "number": 6,
+          "title": "বীজগণিতীয় ভগ্নাংশ"
+        },
+        {
+          "number": 7,
+          "title": "সরল সমীকরণ"
+        },
+        {
+          "number": 8,
+          "title": "সমান্তরাল সরলরেখা"
+        },
+        {
+          "number": 9,
+          "title": "ত্রিভুজ"
+        },
+        {
+          "number": 10,
+          "title": "সর্বসমতা ও সদৃশতা"
+        },
+        {
+          "number": 11,
+          "title": "তথ্য ও উপাত্ত"
+        }
+      ]
+    },
+    {
+      "subject": "বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "নিম্নশ্রেণির জীব"
+        },
+        {
+          "number": 2,
+          "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন"
+        },
+        {
+          "number": 3,
+          "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য"
+        },
+        {
+          "number": 4,
+          "title": "শ্বসন"
+        },
+        {
+          "number": 5,
+          "title": "পরিপাকতন্ত্র ও রক্ত সংবহনতন্ত্র"
+        },
+        {
+          "number": 6,
+          "title": "পদার্থের গঠন"
+        },
+        {
+          "number": 7,
+          "title": "শক্তির ব্যবহার"
+        },
+        {
+          "number": 8,
+          "title": "শব্দের কথা"
+        },
+        {
+          "number": 9,
+          "title": "তাপ ও তাপমাত্রা"
+        },
+        {
+          "number": 10,
+          "title": "বিদ্যুৎ ও চুম্বকের ঘটনা"
+        },
+        {
+          "number": 11,
+          "title": "পারিপার্শ্বিক পরিবর্তন ও বিভিন্ন ঘটনা"
+        },
+        {
+          "number": 12,
+          "title": "সৌরজগৎ ও আমাদের পৃথিবী"
+        },
+        {
+          "number": 13,
+          "title": "প্রাকৃতিক পরিবেশ এবং দূষণ"
+        },
+        {
+          "number": 14,
+          "title": "জলবায়ু পরিবর্তন"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বাংলাদেশের স্বাধীনতা সংগ্রাম"
+        },
+        {
+          "number": 2,
+          "title": "বাংলাদেশের সংস্কৃতি ও সাংস্কৃতিক বৈচিত্র্য"
+        },
+        {
+          "number": 3,
+          "title": "পরিবারে শিশুর বেড়ে ওঠা"
+        },
+        {
+          "number": 4,
+          "title": "বাংলাদেশের অর্থনীতি"
+        },
+        {
+          "number": 5,
+          "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক"
+        },
+        {
+          "number": 6,
+          "title": "বাংলাদেশের নির্বাচন ব্যবস্থা"
+        },
+        {
+          "number": 7,
+          "title": "বাংলাদেশের জলবায়ু"
+        },
+        {
+          "number": 8,
+          "title": "বাংলাদেশের জনসংখ্যা পরিচিতি"
+        },
+        {
+          "number": 9,
+          "title": "প্রবীণ ব্যক্তি ও নারী অধিকার"
+        },
+        {
+          "number": 10,
+          "title": "বাংলাদেশের সামাজিক সমস্যা"
+        },
+        {
+          "number": 11,
+          "title": "এশিয়ার কয়েকটি দেশ"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশ ও আন্তর্জাতিক সহযোগিতা"
+        }
+      ]
+    },
+    {
+      "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি"
+        },
+        {
+          "number": 2,
+          "title": "কম্পিউটার সংশ্লিষ্ট যন্ত্রপাতি"
+        },
+        {
+          "number": 3,
+          "title": "নিরাপদ ও নৈতিক ব্যবহার"
+        },
+        {
+          "number": 4,
+          "title": "ওয়ার্ড প্রসেসিং"
+        },
+        {
+          "number": 5,
+          "title": "শিক্ষায় ইন্টারনেটের ব্যবহার"
+        }
+      ]
+    }
+  ],
+  "8": [
+    {
+      "subject": "সাহিত্য কণিকা (বাংলা ১ম পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গদ্য: অতিথির স্মৃতি"
+        },
+        {
+          "number": 2,
+          "title": "গদ্য: ভাব ও কাজ"
+        },
+        {
+          "number": 3,
+          "title": "গদ্য: পড়ে পাওয়া"
+        },
+        {
+          "number": 4,
+          "title": "গদ্য: তৈলচিত্রের ভূত"
+        },
+        {
+          "number": 5,
+          "title": "গদ্য: এবারের সংগ্রাম স্বাধীনতার সংগ্রাম"
+        },
+        {
+          "number": 6,
+          "title": "গদ্য: বাংলা নববর্ষ"
+        },
+        {
+          "number": 7,
+          "title": "পদ্য: মানবধর্ম"
+        },
+        {
+          "number": 8,
+          "title": "পদ্য: বঙ্গভূমির প্রতি"
+        },
+        {
+          "number": 9,
+          "title": "পদ্য: দুই বিঘা জমি"
+        },
+        {
+          "number": 10,
+          "title": "পদ্য: পাছে লোকে কিছু বলে"
+        },
+        {
+          "number": 11,
+          "title": "পদ্য: নারী"
+        },
+        {
+          "number": 12,
+          "title": "পদ্য: আবার আসিব ফিরে"
+        },
+        {
+          "number": 13,
+          "title": "পদ্য: একুশের গান"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলা ব্যাকরণ ও নির্মিতি (বাংলা ২য় পত্র)",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ধ্বনি ও বর্ণ"
+        },
+        {
+          "number": 2,
+          "title": "সন্ধি"
+        },
+        {
+          "number": 3,
+          "title": "শব্দ ও পদ"
+        },
+        {
+          "number": 4,
+          "title": "বচন ও লিঙ্গ"
+        },
+        {
+          "number": 5,
+          "title": "উপসর্গ ও প্রত্যয়"
+        },
+        {
+          "number": 6,
+          "title": "সমাস"
+        },
+        {
+          "number": 7,
+          "title": "বাক্য ও বিরামচিহ্ন"
+        },
+        {
+          "number": 8,
+          "title": "অনুচ্ছেদ"
+        },
+        {
+          "number": 9,
+          "title": "সারাংশ ও ভাবসম্প্রসারণ"
+        },
+        {
+          "number": 10,
+          "title": "পত্র ও প্রবন্ধ রচনা"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "A Glimpse of Our Culture"
+        },
+        {
+          "number": 2,
+          "title": "Food and Nutrition"
+        },
+        {
+          "number": 3,
+          "title": "Health and Hygiene"
+        },
+        {
+          "number": 4,
+          "title": "Check Your Reference"
+        },
+        {
+          "number": 5,
+          "title": "Bangabandhu and Bangladesh"
+        },
+        {
+          "number": 6,
+          "title": "Going on a Foreign Trip"
+        },
+        {
+          "number": 7,
+          "title": "Different People"
+        },
+        {
+          "number": 8,
+          "title": "Different Occupations"
+        },
+        {
+          "number": 9,
+          "title": "News! News! News!"
+        },
+        {
+          "number": 10,
+          "title": "Things That Have Changed Our Life"
+        }
+      ]
+    },
+    {
+      "subject": "English Grammar and Composition",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Parts of Speech"
+        },
+        {
+          "number": 2,
+          "title": "Tense & Modals"
+        },
+        {
+          "number": 3,
+          "title": "Articles & Prepositions"
+        },
+        {
+          "number": 4,
+          "title": "Voice & Narration"
+        },
+        {
+          "number": 5,
+          "title": "Transformation of Sentences"
+        },
+        {
+          "number": 6,
+          "title": "Punctuation"
+        },
+        {
+          "number": 7,
+          "title": "Email & Dialogue"
+        },
+        {
+          "number": 8,
+          "title": "Composition"
+        }
+      ]
+    },
+    {
+      "subject": "গণিত",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "প্যাটার্ন"
+        },
+        {
+          "number": 2,
+          "title": "মুনাফা"
+        },
+        {
+          "number": 3,
+          "title": "পরিমাপ"
+        },
+        {
+          "number": 4,
+          "title": "বীজগণিতীয় সূত্রাবলি ও প্রয়োগ"
+        },
+        {
+          "number": 5,
+          "title": "বীজগণিতীয় ভগ্নাংশ"
+        },
+        {
+          "number": 6,
+          "title": "সরল সহসমীকরণ"
+        },
+        {
+          "number": 7,
+          "title": "সেট"
+        },
+        {
+          "number": 8,
+          "title": "চতুর্ভুজ"
+        },
+        {
+          "number": 9,
+          "title": "পিথাগোরাসের উপপাদ্য"
+        },
+        {
+          "number": 10,
+          "title": "বৃত্ত"
+        },
+        {
+          "number": 11,
+          "title": "তথ্য ও উপাত্ত"
+        }
+      ]
+    },
+    {
+      "subject": "বিজ্ঞান",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "প্রাণিজগতের শ্রেণিবিন্যাস"
+        },
+        {
+          "number": 2,
+          "title": "জীবের বৃদ্ধি ও বংশগতি"
+        },
+        {
+          "number": 3,
+          "title": "ব্যাপন"
+        },
+        {
+          "number": 4,
+          "title": "অভিস্রবণ ও প্রস্বেদন"
+        },
+        {
+          "number": 5,
+          "title": "উদ্ভিদে বংশবৃদ্ধি"
+        },
+        {
+          "number": 6,
+          "title": "সমন্বয় ও নিঃসরণ"
+        },
+        {
+          "number": 7,
+          "title": "পরমাণুর গঠন"
+        },
+        {
+          "number": 8,
+          "title": "পৃথিবী ও মহাকর্ষ"
+        },
+        {
+          "number": 9,
+          "title": "রাসায়নিক বিক্রিয়া"
+        },
+        {
+          "number": 10,
+          "title": "বর্তনী ও চলবিদ্যুৎ"
+        },
+        {
+          "number": 11,
+          "title": "অম্ল"
+        },
+        {
+          "number": 12,
+          "title": "ক্ষারক ও লবণ"
+        },
+        {
+          "number": 13,
+          "title": "আলো"
+        },
+        {
+          "number": 14,
+          "title": "মহাকাশ ও উপগ্রহ"
+        },
+        {
+          "number": 15,
+          "title": "খাদ্য ও পুষ্টি"
+        },
+        {
+          "number": 16,
+          "title": "পরিবেশ এবং বাস্তুতন্ত্র"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ঔপনিবেশিক যুগ ও বাংলার স্বাধীনতা সংগ্রাম"
+        },
+        {
+          "number": 2,
+          "title": "বাংলাদেশের মুক্তিযুদ্ধ"
+        },
+        {
+          "number": 3,
+          "title": "বাংলাদেশের সাংস্কৃতিক পরিবর্তন ও উন্নয়ন"
+        },
+        {
+          "number": 4,
+          "title": "ঔপনিবেশিক যুগের প্রত্নতাত্ত্বিক ঐতিহ্য"
+        },
+        {
+          "number": 5,
+          "title": "সামাজিকীকরণ ও উন্নয়ন"
+        },
+        {
+          "number": 6,
+          "title": "বাংলাদেশের অর্থনীতি"
+        },
+        {
+          "number": 7,
+          "title": "বাংলাদেশ রাষ্ট্র ও সরকার ব্যবস্থা"
+        },
+        {
+          "number": 8,
+          "title": "বাংলাদেশের দুর্যোগ"
+        },
+        {
+          "number": 9,
+          "title": "বাংলাদেশের জনসংখ্যা ও উন্নয়ন"
+        },
+        {
+          "number": 10,
+          "title": "বাংলাদেশের সামাজিক সমস্যা"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশের বিভিন্ন নৃ-গোষ্ঠী"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশের প্রাকৃতিক সম্পদ"
+        },
+        {
+          "number": 13,
+          "title": "বাংলাদেশ এবং বিভিন্ন আঞ্চলিক ও আন্তর্জাতিক সহযোগী সংস্থা"
+        }
+      ]
+    },
+    {
+      "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "group": "",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব"
+        },
+        {
+          "number": 2,
+          "title": "কম্পিউটার নেটওয়ার্ক"
+        },
+        {
+          "number": 3,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার"
+        },
+        {
+          "number": 4,
+          "title": "স্প্রেডশিটের ব্যবহার"
+        },
+        {
+          "number": 5,
+          "title": "শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার"
+        }
+      ]
+    }
+  ],
+  "9-10 (SSC)": [
+    {
+      "subject": "বাংলা সাহিত্য (বাংলা ১ম পত্র)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "গদ্য: সুভা"
+        },
+        {
+          "number": 2,
+          "title": "গদ্য: বই পড়া"
+        },
+        {
+          "number": 3,
+          "title": "গদ্য: অভাগীর স্বর্গ"
+        },
+        {
+          "number": 4,
+          "title": "গদ্য: পল্লিসাহিত্য"
+        },
+        {
+          "number": 5,
+          "title": "গদ্য: আম-আঁটির ভেঁপু"
+        },
+        {
+          "number": 6,
+          "title": "গদ্য: মানুষ মুহম্মদ (স.)"
+        },
+        {
+          "number": 7,
+          "title": "গদ্য: নিমগাছ"
+        },
+        {
+          "number": 8,
+          "title": "গদ্য: উপেক্ষিত শক্তির উদ্বোধন"
+        },
+        {
+          "number": 9,
+          "title": "গদ্য: শিক্ষা ও মনুষ্যত্ব"
+        },
+        {
+          "number": 10,
+          "title": "গদ্য: প্রবাস বন্ধু"
+        },
+        {
+          "number": 11,
+          "title": "গদ্য: মমতাদি"
+        },
+        {
+          "number": 12,
+          "title": "গদ্য: পয়লা বৈশাখ"
+        },
+        {
+          "number": 13,
+          "title": "গদ্য: একাত্তরের দিনগুলি"
+        },
+        {
+          "number": 14,
+          "title": "গদ্য: সাহিত্যের রূপ ও রীতি"
+        },
+        {
+          "number": 15,
+          "title": "গদ্য: নিয়তি"
+        },
+        {
+          "number": 16,
+          "title": "পদ্য: বঙ্গবাণী"
+        },
+        {
+          "number": 17,
+          "title": "পদ্য: কপোতাক্ষ নদ"
+        },
+        {
+          "number": 18,
+          "title": "পদ্য: জীবন-সঙ্গীত"
+        },
+        {
+          "number": 19,
+          "title": "পদ্য: জুতা-আবিষ্কার"
+        },
+        {
+          "number": 20,
+          "title": "পদ্য: ঝর্ণার গান"
+        },
+        {
+          "number": 21,
+          "title": "পদ্য: মানুষ"
+        },
+        {
+          "number": 22,
+          "title": "পদ্য: সেইদিন এই মাঠ"
+        },
+        {
+          "number": 23,
+          "title": "পদ্য: পল্লিজননী"
+        },
+        {
+          "number": 24,
+          "title": "পদ্য: আশা"
+        },
+        {
+          "number": 25,
+          "title": "পদ্য: আমি কোনো আগন্তুক নই"
+        },
+        {
+          "number": 26,
+          "title": "পদ্য: তোমাকে পাওয়ার জন্যে"
+        },
+        {
+          "number": 27,
+          "title": "পদ্য: হে স্বাধীনতা"
+        },
+        {
+          "number": 28,
+          "title": "পদ্য: আমার পরিচয়"
+        },
+        {
+          "number": 29,
+          "title": "পদ্য: স্বাধীনতা"
+        },
+        {
+          "number": 30,
+          "title": "পদ্য: এই শব্দটি কীভাবে আমাদের হলো"
+        },
+        {
+          "number": 31,
+          "title": "সহপাঠ: উপন্যাস (কাকতাড়ুয়া)"
+        },
+        {
+          "number": 32,
+          "title": "সহপাঠ: নাটক (বহিপীর)"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি (বাংলা ২য় পত্র)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বাংলা ভাষা ও ব্যাকরণ"
+        },
+        {
+          "number": 2,
+          "title": "ধ্বনিতত্ত্ব (ধ্বনি পরিবর্তন, ণ-ত্ব ও ষ-ত্ব বিধান, সন্ধি)"
+        },
+        {
+          "number": 3,
+          "title": "রূপতত্ত্ব (পুরুষ ও স্ত্রীবাচক শব্দ, দ্বিরুক্ত শব্দ, সংখ্যাবাচক শব্দ, বচন, পদাশ্রিত নির্দেশ"
+        },
+        {
+          "number": 4,
+          "title": "সমাস"
+        },
+        {
+          "number": 5,
+          "title": "উপসর্গ"
+        },
+        {
+          "number": 6,
+          "title": "কৃৎ ও তদ্ধিত প্রত্যয়"
+        },
+        {
+          "number": 7,
+          "title": "পদ প্রকরণ"
+        },
+        {
+          "number": 8,
+          "title": "ক্রিয়ার কাল"
+        },
+        {
+          "number": 9,
+          "title": "কারক ও বিভক্তি"
+        },
+        {
+          "number": 10,
+          "title": "অনুসর্গ"
+        },
+        {
+          "number": 11,
+          "title": "বাক্যতত্ত্ব (বাক্য প্রকরণ, বাচ্য, উক্তি পরিবর্তন)"
+        },
+        {
+          "number": 12,
+          "title": "নির্মিতি (সারাংশ, ভাবসম্প্রসারণ, পত্রলিখন, অনুচ্ছেদ, প্রতিবেদন, প্রবন্ধ রচনা)"
+        }
+      ]
+    },
+    {
+      "subject": "English for Today (English 1st Paper)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Father of the Nation"
+        },
+        {
+          "number": 2,
+          "title": "Pastimes"
+        },
+        {
+          "number": 3,
+          "title": "Events and Festivals"
+        },
+        {
+          "number": 4,
+          "title": "Are We Aware?"
+        },
+        {
+          "number": 5,
+          "title": "Nature and Environment"
+        },
+        {
+          "number": 6,
+          "title": "Our Neighbours"
+        },
+        {
+          "number": 7,
+          "title": "People Who Stand Out"
+        },
+        {
+          "number": 8,
+          "title": "World Heritage"
+        },
+        {
+          "number": 9,
+          "title": "Unconventional Jobs"
+        },
+        {
+          "number": 10,
+          "title": "Dreams"
+        },
+        {
+          "number": 11,
+          "title": "Renewable Energy"
+        },
+        {
+          "number": 12,
+          "title": "Roots"
+        },
+        {
+          "number": 13,
+          "title": "Media and Modes of E-communication"
+        },
+        {
+          "number": 14,
+          "title": "Pleasure and Purpose"
+        }
+      ]
+    },
+    {
+      "subject": "English Grammar and Composition (English 2nd Paper)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Parts of Speech & Articles"
+        },
+        {
+          "number": 2,
+          "title": "Prepositions & Right Form of Verbs"
+        },
+        {
+          "number": 3,
+          "title": "Tense & Connectors"
+        },
+        {
+          "number": 4,
+          "title": "Changing Sentences (Voice, Degree, Affirmative/Negative, Simple/Complex/Compound)"
+        },
+        {
+          "number": 5,
+          "title": "Narration & Tag Questions"
+        },
+        {
+          "number": 6,
+          "title": "Punctuation & Capitalization"
+        },
+        {
+          "number": 7,
+          "title": "Paragraph & Completing Story"
+        },
+        {
+          "number": 8,
+          "title": "CV with Cover Letter"
+        },
+        {
+          "number": 9,
+          "title": "Formal Letter & Email"
+        },
+        {
+          "number": 10,
+          "title": "Graph/Chart Description & Composition"
+        }
+      ]
+    },
+    {
+      "subject": "গণিত (General Mathematics)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "বাস্তব সংখ্যা"
+        },
+        {
+          "number": 2,
+          "title": "সেট ও ফাংশন"
+        },
+        {
+          "number": 3,
+          "title": "বীজগণিতীয় রাশি"
+        },
+        {
+          "number": 4,
+          "title": "সূচক ও লগারিদম"
+        },
+        {
+          "number": 5,
+          "title": "এক চলকবিশিষ্ট সমীকরণ"
+        },
+        {
+          "number": 6,
+          "title": "রেখা"
+        },
+        {
+          "number": 7,
+          "title": "কোণ ও ত্রিভুজ"
+        },
+        {
+          "number": 8,
+          "title": "ব্যবহারিক জ্যামিতি"
+        },
+        {
+          "number": 9,
+          "title": "বৃত্ত"
+        },
+        {
+          "number": 10,
+          "title": "ত্রিকোণমিতিক অনুপাত"
+        },
+        {
+          "number": 11,
+          "title": "দূরত্ব ও উচ্চতা"
+        },
+        {
+          "number": 12,
+          "title": "বীজগণিতীয় অনুপাত ও সমানুপাত"
+        },
+        {
+          "number": 13,
+          "title": "দুই চলকবিশিষ্ট সরল সহসমীকরণ"
+        },
+        {
+          "number": 14,
+          "title": "সসীম ধারা"
+        },
+        {
+          "number": 15,
+          "title": "অনুপাত"
+        },
+        {
+          "number": 16,
+          "title": "সদৃশতা ও প্রতিসমতা"
+        },
+        {
+          "number": 17,
+          "title": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য"
+        },
+        {
+          "number": 18,
+          "title": "পরিমিতি"
+        },
+        {
+          "number": 19,
+          "title": "পরিসংখ্যান"
+        }
+      ]
+    },
+    {
+      "subject": "তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "তথ্য ও যোগাযোগ প্রযুক্তি এবং আমাদের বাংলাদেশ"
+        },
+        {
+          "number": 2,
+          "title": "কম্পিউটার ও কম্পিউটার ব্যবহারকারীর নিরাপত্তা"
+        },
+        {
+          "number": 3,
+          "title": "আমার শিক্ষায় ইন্টারনেট"
+        },
+        {
+          "number": 4,
+          "title": "আমার লেখালেখি ও হিসাব"
+        },
+        {
+          "number": 5,
+          "title": "মাল্টিমিডিয়া ও গ্রাফিক্স"
+        },
+        {
+          "number": 6,
+          "title": "ডেটাবেজ ও এর ব্যবহার"
+        }
+      ]
+    },
+    {
+      "subject": "ধর্ম ও নৈতিক শিক্ষা",
+      "group": "সকল বিভাগের আবশ্যিক বিষয়সমূহ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "আকাইদ ও নৈতিক জীবন"
+        },
+        {
+          "number": 2,
+          "title": "শরিয়তের উৎস / ধর্মীয় শাস্ত্র"
+        },
+        {
+          "number": 3,
+          "title": "ইবাদত / উপাসনা ও আচার"
+        },
+        {
+          "number": 4,
+          "title": "আখলাক / মানবিক মূল্যবোধ"
+        },
+        {
+          "number": 5,
+          "title": "আদর্শ জীবনচরিত"
+        }
+      ]
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান (Physics)",
+      "group": "বিজ্ঞান বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ভৌত রাশি ও পরিমাপ"
+        },
+        {
+          "number": 2,
+          "title": "গতি"
+        },
+        {
+          "number": 3,
+          "title": "বল"
+        },
+        {
+          "number": 4,
+          "title": "কাজ"
+        },
+        {
+          "number": 5,
+          "title": "ক্ষমতা ও শক্তি"
+        },
+        {
+          "number": 6,
+          "title": "পদার্থের অবস্থা ও চাপ"
+        },
+        {
+          "number": 7,
+          "title": "বস্তুর ওপর তাপের প্রভাব"
+        },
+        {
+          "number": 8,
+          "title": "তরঙ্গ ও শব্দ"
+        },
+        {
+          "number": 9,
+          "title": "আলোর প্রতিফলন"
+        },
+        {
+          "number": 10,
+          "title": "আলোর প্রতিসরণ"
+        },
+        {
+          "number": 11,
+          "title": "স্থির বিদ্যুৎ"
+        },
+        {
+          "number": 12,
+          "title": "চলবিদ্যুৎ"
+        },
+        {
+          "number": 13,
+          "title": "বিদ্যুতের চৌম্বক ক্রিয়া"
+        },
+        {
+          "number": 14,
+          "title": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স"
+        },
+        {
+          "number": 15,
+          "title": "জীবন বাঁচাতে পদার্থবিজ্ঞান"
+        }
+      ]
+    },
+    {
+      "subject": "রসায়ন (Chemistry)",
+      "group": "বিজ্ঞান বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "রসায়নের ধারণা"
+        },
+        {
+          "number": 2,
+          "title": "পদার্থের অবস্থা"
+        },
+        {
+          "number": 3,
+          "title": "পদার্থের গঠন"
+        },
+        {
+          "number": 4,
+          "title": "পর্যায় সারণি"
+        },
+        {
+          "number": 5,
+          "title": "রাসায়নিক বন্ধন"
+        },
+        {
+          "number": 6,
+          "title": "মোলের ধারণা ও রাসায়নিক গণনা"
+        },
+        {
+          "number": 7,
+          "title": "রাসায়নিক বিক্রিয়া"
+        },
+        {
+          "number": 8,
+          "title": "রসায়ন ও শক্তি"
+        },
+        {
+          "number": 9,
+          "title": "এসিড-ক্ষারক সমতা"
+        },
+        {
+          "number": 10,
+          "title": "খনিজ সম্পদ: ধাতু-অধাতু"
+        },
+        {
+          "number": 11,
+          "title": "খনিজ সম্পদ: জীবাশ্ম"
+        },
+        {
+          "number": 12,
+          "title": "আমাদের জীবনে রসায়ন"
+        }
+      ]
+    },
+    {
+      "subject": "জীববিজ্ঞান (Biology)",
+      "group": "বিজ্ঞান বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "জীবন পাঠ"
+        },
+        {
+          "number": 2,
+          "title": "জীবকোষ ও টিস্যু"
+        },
+        {
+          "number": 3,
+          "title": "কোষ বিভাজন"
+        },
+        {
+          "number": 4,
+          "title": "জীবনীশক্তি"
+        },
+        {
+          "number": 5,
+          "title": "খাদ্য"
+        },
+        {
+          "number": 6,
+          "title": "পুষ্টি এবং পরিপাক"
+        },
+        {
+          "number": 7,
+          "title": "জীবে পরিবহন"
+        },
+        {
+          "number": 8,
+          "title": "গ্যাসীয় বিনিময়"
+        },
+        {
+          "number": 9,
+          "title": "রেচন প্রক্রিয়া"
+        },
+        {
+          "number": 10,
+          "title": "দৃঢ়তা প্রদান ও চলন"
+        },
+        {
+          "number": 11,
+          "title": "সমন্বয়"
+        },
+        {
+          "number": 12,
+          "title": "জীবের প্রজনন"
+        },
+        {
+          "number": 13,
+          "title": "জীবের বংশগতি ও বিবর্তন"
+        },
+        {
+          "number": 14,
+          "title": "জীবের পরিবেশ"
+        },
+        {
+          "number": 15,
+          "title": "জীবপ্রযুক্তি"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ ও বিশ্বপরিচয় (BGS)",
+      "group": "বিজ্ঞান বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭-১৯৭০)"
+        },
+        {
+          "number": 2,
+          "title": "স্বাধীন বাংলাদেশ"
+        },
+        {
+          "number": 3,
+          "title": "সৌরজগৎ ও ভূমণ্ডল"
+        },
+        {
+          "number": 4,
+          "title": "বাংলাদেশের ভূপ্রকৃতি ও জলবায়ু"
+        },
+        {
+          "number": 5,
+          "title": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ"
+        },
+        {
+          "number": 6,
+          "title": "রাষ্ট্র"
+        },
+        {
+          "number": 7,
+          "title": "নাগরিকতা ও আইন"
+        },
+        {
+          "number": 8,
+          "title": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা"
+        },
+        {
+          "number": 9,
+          "title": "বাংলাদেশের গণতন্ত্র ও নির্বাচন"
+        },
+        {
+          "number": 10,
+          "title": "জাতিসংঘ ও বাংলাদেশ"
+        },
+        {
+          "number": 11,
+          "title": "টেকসই উন্নয়ন অভীষ্ট (SDG)"
+        },
+        {
+          "number": 12,
+          "title": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা"
+        },
+        {
+          "number": 13,
+          "title": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি"
+        },
+        {
+          "number": 14,
+          "title": "বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা"
+        },
+        {
+          "number": 15,
+          "title": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ"
+        },
+        {
+          "number": 16,
+          "title": "বাংলাদেশের সামাজিক পরিবর্তন"
+        },
+        {
+          "number": 17,
+          "title": "বাংলাদেশের সামাজিক সমস্যা ও এর প্রতিকার"
+        }
+      ]
+    },
+    {
+      "subject": "উচ্চতর গণিত (Higher Mathematics - ঐচ্ছিক/নৈর্বাচনিক)",
+      "group": "বিজ্ঞান বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "সেট ও ফাংশন"
+        },
+        {
+          "number": 2,
+          "title": "বীজগণিতীয় রাশি"
+        },
+        {
+          "number": 3,
+          "title": "জ্যামিতি"
+        },
+        {
+          "number": 4,
+          "title": "জ্যামিতিক অঙ্কন"
+        },
+        {
+          "number": 5,
+          "title": "সমীকরণ"
+        },
+        {
+          "number": 6,
+          "title": "অসমতা"
+        },
+        {
+          "number": 7,
+          "title": "অসীম ধারা"
+        },
+        {
+          "number": 8,
+          "title": "ত্রিকোণমিতি"
+        },
+        {
+          "number": 9,
+          "title": "সূচকীয় ও লগারিদমীয় ফাংশন"
+        },
+        {
+          "number": 10,
+          "title": "দ্বিপদী বিস্তৃতি"
+        },
+        {
+          "number": 11,
+          "title": "স্থানাঙ্ক জ্যামিতি"
+        },
+        {
+          "number": 12,
+          "title": "সমতলীয় ভেক্টর"
+        },
+        {
+          "number": 13,
+          "title": "ঘন জ্যামিতি"
+        },
+        {
+          "number": 14,
+          "title": "সম্ভাবনা"
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+      "group": "মানবিক বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ইতিহাস পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "বিশ্বসভ্যতা (মিশর, সিন্ধু, গ্রিক, রোম)"
+        },
+        {
+          "number": 3,
+          "title": "প্রাচীন বাংলার জনপদ"
+        },
+        {
+          "number": 4,
+          "title": "প্রাচীন বাংলার রাজনৈতিক ইতিহাস"
+        },
+        {
+          "number": 5,
+          "title": "প্রাচীন বাংলার সামাজিক"
+        },
+        {
+          "number": 6,
+          "title": "অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস"
+        },
+        {
+          "number": 7,
+          "title": "মধ্যযুগে বাংলার রাজনৈতিক ইতিহাস"
+        },
+        {
+          "number": 8,
+          "title": "মধ্যযুগে বাংলার সামাজিক ও সাংস্কৃতিক ইতিহাস"
+        },
+        {
+          "number": 9,
+          "title": "বাংলায় ইংরেজ শাসনের সূচনা"
+        },
+        {
+          "number": 10,
+          "title": "ইংরেজ শাসনামলে বাংলায় প্রতিরোধ"
+        },
+        {
+          "number": 11,
+          "title": "নবজাগরণ ও সংস্কার আন্দোলন"
+        },
+        {
+          "number": 12,
+          "title": "ইংরেজ শাসনামলে বাংলার স্বাধিকার আন্দোলন"
+        },
+        {
+          "number": 13,
+          "title": "ভাষা আন্দোলন ও পরবর্তী রাজনৈতিক ঘটনাপ্রবাহ"
+        },
+        {
+          "number": 14,
+          "title": "সামরিক শাসন ও স্বাধিকার আন্দোলন"
+        },
+        {
+          "number": 15,
+          "title": "সত্তরের নির্বাচন এবং মুক্তিযুদ্ধ"
+        },
+        {
+          "number": 16,
+          "title": "বঙ্গবন্ধু শেখ মুজিবুর রহমানের শাসনকাল"
+        }
+      ]
+    },
+    {
+      "subject": "ভূগোল ও পরিবেশ (Geography and Environment)",
+      "group": "মানবিক বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ভূগোল ও পরিবেশ"
+        },
+        {
+          "number": 2,
+          "title": "মহাবিশ্ব ও আমাদের পৃথিবী"
+        },
+        {
+          "number": 3,
+          "title": "মানচিত্র পঠন ও ব্যবহার"
+        },
+        {
+          "number": 4,
+          "title": "পৃথিবীর অভ্যন্তরীণ ও বাহ্যিক গঠন"
+        },
+        {
+          "number": 5,
+          "title": "বায়ুমণ্ডল"
+        },
+        {
+          "number": 6,
+          "title": "বারিমণ্ডল"
+        },
+        {
+          "number": 7,
+          "title": "জনসংখ্যা"
+        },
+        {
+          "number": 8,
+          "title": "মানব বসতি"
+        },
+        {
+          "number": 9,
+          "title": "সম্পদ ও অর্থনৈতিক কার্যাবলি"
+        },
+        {
+          "number": 10,
+          "title": "বাংলাদেশের ভৌগোলিক বিবরণ"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশের সম্পদ ও শিল্প"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশের যোগাযোগ ব্যবস্থা ও বাণিজ্য"
+        },
+        {
+          "number": 13,
+          "title": "বাংলাদেশের উন্নয়ন কর্মকাণ্ড ও পরিবেশের ভারসাম্য"
+        },
+        {
+          "number": 14,
+          "title": "বাংলাদেশের প্রাকৃতিক দুর্যোগ"
+        }
+      ]
+    },
+    {
+      "subject": "পৌরনীতি ও নাগরিকতা (Civics and Citizenship)",
+      "group": "মানবিক বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "পৌরনীতি ও নাগরিকতা"
+        },
+        {
+          "number": 2,
+          "title": "নাগরিক ও নাগরিকতা"
+        },
+        {
+          "number": 3,
+          "title": "নাগরিকতার সাথে সম্পর্কিত বিষয়াবলি (আইন, স্বাধীনতা, সাম্য)"
+        },
+        {
+          "number": 4,
+          "title": "রাষ্ট্র ও সরকার ব্যবস্থা"
+        },
+        {
+          "number": 5,
+          "title": "সংবিধান"
+        },
+        {
+          "number": 6,
+          "title": "বাংলাদেশের সরকার ব্যবস্থা"
+        },
+        {
+          "number": 7,
+          "title": "গণতন্ত্রে রাজনৈতিক দল ও নির্বাচন"
+        },
+        {
+          "number": 8,
+          "title": "বাংলাদেশের স্থানীয় সরকার ব্যবস্থা"
+        },
+        {
+          "number": 9,
+          "title": "নাগরিক সমস্যা ও আমাদের করণীয়"
+        },
+        {
+          "number": 10,
+          "title": "স্বাধীন বাংলাদেশের অভ্যুদয়ে নাগরিক চেতনা"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন"
+        }
+      ]
+    },
+    {
+      "subject": "অর্থনীতি (Economics)",
+      "group": "মানবিক বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "অর্থনীতি পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "অর্থনীতির গুরুত্বপূর্ণ ধারণাসমূহ"
+        },
+        {
+          "number": 3,
+          "title": "উপযোগ"
+        },
+        {
+          "number": 4,
+          "title": "চাহিদা"
+        },
+        {
+          "number": 5,
+          "title": "যোগান ও ভারসাম্য"
+        },
+        {
+          "number": 6,
+          "title": "উৎপাদন ও সংগঠন"
+        },
+        {
+          "number": 7,
+          "title": "বাজার"
+        },
+        {
+          "number": 8,
+          "title": "জাতীয় আয় ও এর পরিমাপ"
+        },
+        {
+          "number": 9,
+          "title": "অর্থ ও ব্যাংক ব্যবস্থা"
+        },
+        {
+          "number": 10,
+          "title": "বাংলাদেশের অর্থনীতি"
+        },
+        {
+          "number": 11,
+          "title": "বাংলাদেশের গুরুত্বপূর্ণ অর্থনৈতিক প্রসঙ্গ"
+        },
+        {
+          "number": 12,
+          "title": "সরকারি অর্থব্যবস্থা"
+        }
+      ]
+    },
+    {
+      "subject": "বিজ্ঞান (General Science)",
+      "group": "মানবিক বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "উন্নততর জীবনধারা"
+        },
+        {
+          "number": 2,
+          "title": "জীবনের জন্য পানি"
+        },
+        {
+          "number": 3,
+          "title": "হৃদযন্ত্রের যত কথা"
+        },
+        {
+          "number": 4,
+          "title": "নবজীবনের সূচনা"
+        },
+        {
+          "number": 5,
+          "title": "দেখতে হলে আলো চাই"
+        },
+        {
+          "number": 6,
+          "title": "পলিমার"
+        },
+        {
+          "number": 7,
+          "title": "অম্ল"
+        },
+        {
+          "number": 8,
+          "title": "ক্ষারক ও লবণের ব্যবহার"
+        },
+        {
+          "number": 9,
+          "title": "আমাদের সম্পদ"
+        },
+        {
+          "number": 10,
+          "title": "দুর্যোগের সাথে বসবাস"
+        },
+        {
+          "number": 11,
+          "title": "এসো বলকে জানি"
+        },
+        {
+          "number": 12,
+          "title": "জীবপ্রযুক্তি"
+        },
+        {
+          "number": 13,
+          "title": "প্রাত্যহিক জীবনে তড়িৎ"
+        },
+        {
+          "number": 14,
+          "title": "সবাই কাছাকাছি"
+        },
+        {
+          "number": 15,
+          "title": "জীবন বাঁচাতে বিজ্ঞান"
+        }
+      ]
+    },
+    {
+      "subject": "হিসাববিজ্ঞান (Accounting)",
+      "group": "ব্যবসায় শিক্ষা বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "হিসাববিজ্ঞান পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "লেনদেন"
+        },
+        {
+          "number": 3,
+          "title": "দুতরফা দাখিলা পদ্ধতি"
+        },
+        {
+          "number": 4,
+          "title": "মূলধন ও মুনাফা জাতীয় লেনদেন"
+        },
+        {
+          "number": 5,
+          "title": "হিসাব"
+        },
+        {
+          "number": 6,
+          "title": "জাবেদা"
+        },
+        {
+          "number": 7,
+          "title": "খতিয়ান"
+        },
+        {
+          "number": 8,
+          "title": "নগদান বই"
+        },
+        {
+          "number": 9,
+          "title": "রেওয়ামিল"
+        },
+        {
+          "number": 10,
+          "title": "আর্থিক বিবরণী"
+        },
+        {
+          "number": 11,
+          "title": "পণ্যের ক্রয়মূল্য"
+        },
+        {
+          "number": 12,
+          "title": "উৎপাদন ব্যয় ও বিক্রয়মূল্য"
+        },
+        {
+          "number": 13,
+          "title": "পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব"
+        }
+      ]
+    },
+    {
+      "subject": "ব্যবসায় উদ্যোগ (Business Entrepreneurship)",
+      "group": "ব্যবসায় শিক্ষা বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "ব্যবসায় পরিচিতি"
+        },
+        {
+          "number": 2,
+          "title": "ব্যবসায় উদ্যোগ ও উদ্যোক্তা"
+        },
+        {
+          "number": 3,
+          "title": "আত্মকর্মসংস্থান"
+        },
+        {
+          "number": 4,
+          "title": "মালিকানার ভিত্তিতে ব্যবসায়"
+        },
+        {
+          "number": 5,
+          "title": "ব্যবসায়ের আইনগত দিক"
+        },
+        {
+          "number": 6,
+          "title": "ব্যবসায় পরিকল্পনা"
+        },
+        {
+          "number": 7,
+          "title": "বাংলাদেশের শিল্প"
+        },
+        {
+          "number": 8,
+          "title": "ব্যবসায় প্রতিষ্ঠানের ব্যবস্থাপনা"
+        },
+        {
+          "number": 9,
+          "title": "বিপণন"
+        },
+        {
+          "number": 10,
+          "title": "ব্যবসায় উদ্যোগ উন্নয়নে সহায়ক সেবা"
+        },
+        {
+          "number": 11,
+          "title": "ব্যবসায় নৈতিকতা ও সামাজিক দায়বদ্ধতা"
+        },
+        {
+          "number": 12,
+          "title": "বাংলাদেশের অর্থনীতিতে সফল উদ্যোক্তাদের অবদান"
+        }
+      ]
+    },
+    {
+      "subject": "ফিন্যান্স ও ব্যাংকিং (Finance and Banking)",
+      "group": "ব্যবসায় শিক্ষা বিভাগ",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "অর্থায়ন ও ব্যবসায় অর্থায়ন"
+        },
+        {
+          "number": 2,
+          "title": "অর্থায়নের উৎস"
+        },
+        {
+          "number": 3,
+          "title": "অর্থের সময়মূল্য"
+        },
+        {
+          "number": 4,
+          "title": "ঝুঁকি ও অনিশ্চয়তা"
+        },
+        {
+          "number": 5,
+          "title": "মূলধনি আয়-ব্যয় প্রাক্কলন"
+        },
+        {
+          "number": 6,
+          "title": "মূলধন ব্যয়"
+        },
+        {
+          "number": 7,
+          "title": "শেয়ার"
+        },
+        {
+          "number": 8,
+          "title": "বন্ড ও ডিবেঞ্চার"
+        },
+        {
+          "number": 9,
+          "title": "মুদ্রা"
+        },
+        {
+          "number": 10,
+          "title": "ব্যাংক ও ব্যাংকিং"
+        },
+        {
+          "number": 11,
+          "title": "ব্যাংকিং ব্যবসায় ও তার ধরন"
+        },
+        {
+          "number": 12,
+          "title": "বাণিজ্যিক ব্যাংক ও তার পরিচিতি"
+        },
+        {
+          "number": 13,
+          "title": "ব্যাংকের আমানত"
+        },
+        {
+          "number": 14,
+          "title": "ব্যাংক ও গ্রাহক"
+        },
+        {
+          "number": 15,
+          "title": "কেন্দ্রীয় ব্যাংক"
+        }
+      ]
+    }
+  ]
+}

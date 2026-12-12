@@ -1,0 +1,6 @@
+{
+  "name": "OpenExam AI",
+  "description": "Apple-inspired cursive hello loading animation and brand reveal studio for OpenExam AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,151 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // === Reusable Security Primitives ===
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // === Validation Blueprints ===
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'role', 'language', 'classLevel', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 80
+        && data.role in ['student', 'teacher']
+        && (!('email' in data) || (data.email is string && data.email.size() >= 3 && data.email.size() <= 160))
+        && (!('language' in data) || (data.language is string && data.language.size() >= 2 && data.language.size() <= 16))
+        && (!('classLevel' in data) || (data.classLevel is string && data.classLevel.size() >= 1 && data.classLevel.size() <= 80))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWorkspaceState(data, userId) {
+      return data.keys().hasAll(['ownerId', 'language', 'taskCount', 'examCount', 'noteCount', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'language', 'classLevel', 'taskCount', 'examCount', 'noteCount', 'updatedAt'])
+        && data.ownerId is string
+        && data.ownerId == userId
+        && data.ownerId == request.auth.uid
+        && data.language is string
+        && data.language.size() >= 2
+        && data.language.size() <= 16
+        && (!('classLevel' in data) || (data.classLevel is string && data.classLevel.size() >= 1 && data.classLevel.size() <= 80))
+        && data.taskCount is int
+        && data.taskCount >= 0
+        && data.taskCount <= 10000
+        && data.examCount is int
+        && data.examCount >= 0
+        && data.examCount <= 10000
+        && data.noteCount is int
+        && data.noteCount >= 0
+        && data.noteCount <= 10000
+        && data.updatedAt == request.time;
+    }
+
+    function isValidStudyLog(data, userId) {
+      return data.keys().hasAll(['ownerId', 'subject', 'title', 'minutes', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'subject', 'title', 'minutes', 'createdAt'])
+        && data.ownerId is string
+        && data.ownerId == userId
+        && data.ownerId == request.auth.uid
+        && data.subject is string
+        && data.subject.size() >= 1
+        && data.subject.size() <= 80
+        && data.title is string
+        && data.title.size() >= 1
+        && data.title.size() <= 140
+        && data.minutes is int
+        && data.minutes >= 1
+        && data.minutes <= 600
+        && data.createdAt == request.time;
+    }
+
+    // === Collection Rules ===
+    match /users/{userId} {
+      // PII-protected owner-only read & write
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'role', 'language', 'classLevel', 'updatedAt']);
+
+      allow delete: if false;
+
+      match /workspace/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && isValidWorkspaceState(incoming(), userId)
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && isValidWorkspaceState(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().diff(existing()).affectedKeys().hasOnly(['language', 'classLevel', 'taskCount', 'examCount', 'noteCount', 'updatedAt'])
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow delete: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+      }
+
+      match /studyLogs/{logId} {
+        allow get: if isValidId(userId) && isValidId(logId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isValidId(userId)
+          && isValidId(logId)
+          && isOwner(userId)
+          && isValidStudyLog(incoming(), userId)
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(logId) && isOwner(userId);
+      }
+    }
+  }
+}
