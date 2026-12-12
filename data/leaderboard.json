@@ -1,0 +1,54 @@
+[
+  {
+    "id": "lb-1",
+    "name": "Nusrat Jahan",
+    "classLevel": "Class 9–10 (SSC)",
+    "school": "RSIC Science Squad",
+    "todayMinutes": 165,
+    "weeklyMinutes": 940,
+    "streakDays": 14,
+    "topicsDoneToday": 5,
+    "accuracyPct": 92,
+    "xp": 1840,
+    "role": "student"
+  },
+  {
+    "id": "lb-2",
+    "name": "Rafiq Islam",
+    "classLevel": "Class 9–10 (SSC)",
+    "school": "Dhaka Residential",
+    "todayMinutes": 130,
+    "weeklyMinutes": 790,
+    "streakDays": 9,
+    "topicsDoneToday": 4,
+    "accuracyPct": 86,
+    "xp": 1520,
+    "role": "student"
+  },
+  {
+    "id": "lb-3",
+    "name": "Tahmid Kibria",
+    "classLevel": "Team Leader · RSIC",
+    "school": "Rani Bilashmoni Science Club",
+    "todayMinutes": 115,
+    "weeklyMinutes": 740,
+    "streakDays": 18,
+    "topicsDoneToday": 4,
+    "accuracyPct": 95,
+    "xp": 1490,
+    "role": "student"
+  },
+  {
+    "id": "lb-4",
+    "name": "Arafat Hossain",
+    "classLevel": "HSC / A-Level",
+    "school": "Notre Dame Study Circle",
+    "todayMinutes": 85,
+    "weeklyMinutes": 560,
+    "streakDays": 6,
+    "topicsDoneToday": 3,
+    "accuracyPct": 79,
+    "xp": 1120,
+    "role": "student"
+  }
+]
